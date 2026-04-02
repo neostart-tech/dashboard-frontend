@@ -69,7 +69,7 @@
             <div class="space-y-2">
               <div class="flex justify-between items-center ml-2">
                 <label class="text-[10px] font-black text-gray-500 uppercase tracking-[0.2em]">Code d'accès</label>
-                <a href="#" class="text-[10px] font-black text-primary uppercase tracking-widest hover:underline transition-all">Oublié ?</a>
+                <NuxtLink to="/admin/forgot-password" class="text-[10px] font-black text-primary uppercase tracking-widest hover:underline transition-all">Oublié ?</NuxtLink>
               </div>
               <div class="relative group">
                 <input v-model="password" :type="showPassword ? 'text' : 'password'" placeholder="••••••••"
@@ -123,6 +123,7 @@ import Swal from 'sweetalert2';
 
 definePageMeta({
   layout: false,
+  auth: false,
 });
 
 const router = useRouter();

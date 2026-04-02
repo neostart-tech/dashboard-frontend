@@ -31,6 +31,7 @@ Le dossier `app/pages/admin/` contient toutes les vues pré-configurées. Vous p
 4. **📞 Contacts & Réseaux** : Mise à jour dynamique des coordonnées de contact et des liens vers les réseaux sociaux.
 5. **✉️ Messagerie** : Consultation et gestion des messages reçus via le formulaire de contact, avec suivi du statut (lu/non-lu).
 6. **⚙️ Paramètres Profil** : Modification du mot de passe et des informations de l'administrateur connecté.
+34: 7. **🔐 Authentification Avancée** : Système complet de mot de passe oublié et réinitialisation sécurisée par e-mail.
 
 ---
 

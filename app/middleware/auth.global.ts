@@ -10,6 +10,11 @@ export default defineNuxtRouteMiddleware((to) => {
 
   const auth = useAuthStore();
 
+  // Permet de désactiver le middleware sur une page via definePageMeta({ auth: false })
+  if (to.meta.auth === false) {
+    return;
+  }
+
   // Si on est sur une page d'administration, mais pas le login admin
   if (to.path.startsWith('/admin') && to.path !== '/admin/login') {
     // Si l'utilisateur n'est pas connecté
